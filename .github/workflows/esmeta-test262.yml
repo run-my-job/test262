@@ -5,9 +5,9 @@ on: [pull_request]
 jobs:
   esmeta-test262:
     name: 'esmeta test262'
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
-      - name: Checkout 
+      - name: Checkout
         uses: actions/checkout@v4
       - name: Setup JDK
         uses: actions/setup-java@v3
